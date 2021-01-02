@@ -1,0 +1,1 @@
+Benvenuto nel wiki del progetto NoName RPG. Lo scopo del progetto è quello di realizzare un semplice rpg in diversi linguaggi utilizzando gli stessi asset di partenza.
